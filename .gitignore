@@ -1,0 +1,17 @@
+﻿.env
+*.env
+!.env.example
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+vectorstore/
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.ipynb_checkpoints/
+*.log
